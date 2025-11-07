@@ -13,7 +13,16 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMotionUsageDescription": "This app reads your step count to sync it with your account.",
+        "UIBackgroundModes": [
+          "fetch",
+          "fetch"
+        ]
+      },
+      "bundleIdentifier": "com.nielso.expo-custom-local-module-example",
+      "appleTeamId": "WJAZ762LJ6"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +30,18 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACTIVITY_RECOGNITION",
+        "ACTIVITY_RECOGNITION"
+      ],
+      "package": "com.nielso.expocustomlocalmoduleexample"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-background-task"
+    ]
   }
 }
